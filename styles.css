@@ -145,3 +145,43 @@ button.btn{border:0;cursor:pointer;font:inherit;font-weight:600}
 .contact-note{font-size:.85em;font-weight:400;font-style:italic}
 .contact-note::before{content:" ("}
 .contact-note::after{content:")"}
+
+/* 2026-11-30 a11y: 44px tap targets and a consistent :focus-visible ring.
+   Revert by deleting this block. No HTML or copy changes. */
+
+/* Expand the hit area of every link to at least 44px without moving the text. */
+a{position:relative}
+a::after{content:"";position:absolute;left:50%;top:50%;width:100%;height:44px;min-width:44px;min-height:44px;transform:translate(-50%,-50%)}
+
+/* Nav, footer, related-list and button links: visible 44px minimum. */
+.site-header a,
+.site-footer a,
+.btn,
+button,
+h2 + ul > li > a{
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  min-width:44px;
+  box-sizing:border-box;
+}
+.brand{display:flex}
+h2 + ul > li > a{max-width:100%;flex-wrap:wrap}
+
+/* Keyboard focus ring: 2px site-blue, 2px offset, 3:1 against light surfaces.
+   A white 2px box-shadow fills the offset so the ring also contrasts on navy
+   and buy-button fills, where the blue alone is under 3:1. */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible,
+.form select:focus-visible,
+.form textarea:focus-visible,
+.form input:focus-visible{
+  outline:2px solid #1f5fa8;
+  outline-offset:2px;
+  box-shadow:0 0 0 2px #fff;
+}
