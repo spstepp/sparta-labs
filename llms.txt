@@ -1,0 +1,16 @@
+# Sparta Labs templates
+> Spreadsheet templates for therapists, counselors and ABA practices, for Excel and Google Sheets. Instant digital downloads. Not an EHR and not a HIPAA compliance solution.
+
+## Products
+- [Therapist Caseload & Insurance Authorization Tracker](https://templates.spartasite.com/products/caseload-tracker/): authorizations, no-show fees, balance aging, waitlist
+- [Private Practice Money Ledger](https://templates.spartasite.com/products/money-ledger/): income, unpaid claims, expenses, quarterly tax set-asides
+- [License & CE Renewal Tracker](https://templates.spartasite.com/products/ce-renewal-tracker/): licenses, renewal dates, CE hours by category
+- [ABA/BCBA Authorization & Caseload Tracker](https://templates.spartasite.com/products/aba-authorization-tracker/): units used, scheduled and remaining
+- [Private Practice Bundle](https://templates.spartasite.com/products/private-practice-bundle/): caseload tracker, money ledger and CE tracker together
+- [Caseload Tracker Lite, free](https://templates.spartasite.com/products/caseload-tracker-lite/): 5 clients, 60 sessions, 3 authorizations
+
+## Questions
+- [Practice questions](https://templates.spartasite.com/questions/): how therapists track authorizations, fees, CE credits, taxes
+
+## Policies
+- [Refund policy](https://templates.spartasite.com/refund)
